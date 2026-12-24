@@ -1,0 +1,56 @@
+{"name": "הכל", "from_unit": "כוס", "amount": 250.0, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "כף", "amount": 15.0, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "כפית", "amount": 5.0, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "ליטר", "amount": 1000.0, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "חצי כוס", "amount": 125.0, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "שליש כוס", "amount": 83.33, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "רבע כוס", "amount": 62.5, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "חצי ליטר", "amount": 500.0, "unit": "מ״ל"}
+{"name": "הכל", "from_unit": "כף", "amount": 3.0, "unit": "כפיות"}
+{"name": "הכל", "from_unit": "כוס", "amount": 16.67, "unit": "כפות"}
+{"name": "הכל", "from_unit": "כוס", "amount": 50.0, "unit": "כפיות"}
+{"name": "קמח", "from_unit": "כוס", "amount": 140.0, "unit": "גרם"}
+{"name": "קמח", "from_unit": "חצי כוס", "amount": 70.0, "unit": "גרם"}
+{"name": "קמח", "from_unit": "כף", "amount": 9.0, "unit": "גרם"}
+{"name": "קמח", "from_unit": "כפית", "amount": 3.0, "unit": "גרם"}
+{"name": "קמח מלא", "from_unit": "כוס", "amount": 130.0, "unit": "גרם"}
+{"name": "קמח תופח", "from_unit": "כוס", "amount": 140.0, "unit": "גרם"}
+{"name": "קמח שקדים", "from_unit": "כוס", "amount": 100.0, "unit": "גרם"}
+{"name": "קורנפלור", "from_unit": "כוס", "amount": 120.0, "unit": "גרם"}
+{"name": "סולת", "from_unit": "כוס", "amount": 170.0, "unit": "גרם"}
+{"name": "סוכר לבן", "from_unit": "כוס", "amount": 200.0, "unit": "גרם"}
+{"name": "סוכר לבן", "from_unit": "חצי כוס", "amount": 100.0, "unit": "גרם"}
+{"name": "סוכר לבן", "from_unit": "כף", "amount": 12.5, "unit": "גרם"}
+{"name": "סוכר לבן", "from_unit": "כפית", "amount": 4.0, "unit": "גרם"}
+{"name": "סוכר חום", "from_unit": "כוס", "amount": 220.0, "unit": "גרם"}
+{"name": "אבקת סוכר", "from_unit": "כוס", "amount": 120.0, "unit": "גרם"}
+{"name": "דבש", "from_unit": "כוס", "amount": 340.0, "unit": "גרם"}
+{"name": "דבש", "from_unit": "כף", "amount": 21.0, "unit": "גרם"}
+{"name": "סילאן", "from_unit": "כוס", "amount": 320.0, "unit": "גרם"}
+{"name": "מלח", "from_unit": "כף", "amount": 18.0, "unit": "גרם"}
+{"name": "מלח", "from_unit": "כפית", "amount": 6.0, "unit": "גרם"}
+{"name": "אבקת אפייה", "from_unit": "כפית", "amount": 4.0, "unit": "גרם"}
+{"name": "סודה לשתייה", "from_unit": "כפית", "amount": 5.0, "unit": "גרם"}
+{"name": "קקאו", "from_unit": "כוס", "amount": 100.0, "unit": "גרם"}
+{"name": "קקאו", "from_unit": "כף", "amount": 6.0, "unit": "גרם"}
+{"name": "שמן", "from_unit": "כוס", "amount": 220.0, "unit": "גרם"}
+{"name": "שמן", "from_unit": "כוס", "amount": 250.0, "unit": "מ״ל"}
+{"name": "שמן", "from_unit": "כף", "amount": 14.0, "unit": "גרם"}
+{"name": "מים", "from_unit": "כוס", "amount": 250.0, "unit": "גרם"}
+{"name": "מים", "from_unit": "כף", "amount": 15.0, "unit": "גרם"}
+{"name": "חלב", "from_unit": "כוס", "amount": 250.0, "unit": "גרם"}
+{"name": "חלב", "from_unit": "כף", "amount": 15.0, "unit": "גרם"}
+{"name": "שמנת מתוקה", "from_unit": "כוס", "amount": 250.0, "unit": "מ״ל"}
+{"name": "חמאה", "from_unit": "כוס", "amount": 227.0, "unit": "גרם"}
+{"name": "חמאה", "from_unit": "כף", "amount": 14.0, "unit": "גרם"}
+{"name": "חמאה", "from_unit": "כפית", "amount": 5.0, "unit": "גרם"}
+{"name": "אורז לבן", "from_unit": "כוס", "amount": 190.0, "unit": "גרם"}
+{"name": "אורז מלא", "from_unit": "כוס", "amount": 200.0, "unit": "גרם"}
+{"name": "שיבולת שועל", "from_unit": "כוס", "amount": 90.0, "unit": "גרם"}
+{"name": "פסטה יבשה", "from_unit": "כוס", "amount": 100.0, "unit": "גרם"}
+{"name": "עדשים", "from_unit": "כוס", "amount": 190.0, "unit": "גרם"}
+{"name": "קינואה", "from_unit": "כוס", "amount": 170.0, "unit": "גרם"}
+{"name": "אגוזי מלך", "from_unit": "כוס", "amount": 100.0, "unit": "גרם"}
+{"name": "שקדים טחונים", "from_unit": "כוס", "amount": 100.0, "unit": "גרם"}
+{"name": "שוקולד צ'יפס", "from_unit": "כוס", "amount": 170.0, "unit": "גרם"}
+{"name": "קוקוס טחון", "from_unit": "כוס", "amount": 90.0, "unit": "גרם"}

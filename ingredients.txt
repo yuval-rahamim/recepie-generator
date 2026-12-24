@@ -1,5 +1,20 @@
-ביצים
-קמח
-סוכר
-חלב
-שוקולד
+{"name": "ביצים", "amount": 12.0, "unit": "יחידות", "unlimited": false}
+{"name": "ביצה", "amount": 6.0, "unit": "יחידה", "unlimited": false}
+{"name": "עגבניות", "amount": 10.0, "unit": "יחידות", "unlimited": false}
+{"name": "עגבנייה", "amount": 2.0, "unit": "יחידה", "unlimited": false}
+{"name": "מלפפון", "amount": 6.0, "unit": "יחידות", "unlimited": false}
+{"name": "בצל", "amount": 8.0, "unit": "יחידות", "unlimited": false}
+{"name": "שום", "amount": 20.0, "unit": "שיניים", "unlimited": false}
+{"name": "שמן זית", "amount": 20.0, "unit": "כפות", "unlimited": false}
+{"name": "קמח", "amount": 10.0, "unit": "כוסות", "unlimited": false}
+{"name": "חלב", "amount": 5.0, "unit": "כוס", "unlimited": false}
+{"name": "חמאה", "amount": 250.0, "unit": "גרם", "unlimited": false}
+{"name": "סוכר", "amount": 5.0, "unit": "כוס", "unlimited": false}
+{"name": "אבקת אפייה", "amount": 10.0, "unit": "כפיות", "unlimited": false}
+{"name": "פסטה", "amount": 750.0, "unit": "גרם", "unlimited": false}
+{"name": "אורז", "amount": 4.0, "unit": "כוס", "unlimited": false}
+{"name": "תפוחי אדמה", "amount": 12.0, "unit": "יחידות", "unlimited": false}
+{"name": "גזר", "amount": 8.0, "unit": "יחידות", "unlimited": false}
+{"name": "קישוא", "amount": 5.0, "unit": "יחידות", "unlimited": false}
+{"name": "פטרוזיליה", "amount": 10.0, "unit": "כפות", "unlimited": false}
+{"name": "מלח", "unlimited": true}
